@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../../../.."
+		}
+	],
+	"settings": {
+		"java.configuration.updateBuildConfiguration": "automatic",
+		"dbMcp.provider": "postgresql",
+		"dbMcp.connectionString": "1234",
+		"java.compile.nullAnalysis.mode": "automatic"
+	}
+}
